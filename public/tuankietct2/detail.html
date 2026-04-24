@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="css/style1.css">
+
+    <title>Coffee Shop</title>
+</head>
+
+<body>
+
+
+    <!-- LOGIN -->
+    <form action="" id="login" class="p-4">
+        <div class="close">X</div>
+        <div class="row text-center">
+            <h3>Đăng Nhập</h3>
+        </div>
+
+        <label for="">Tài Khoản</label>
+        <input type="text" style="width: 100%;" id="user">
+
+        <label for="">Pasword</label>
+        <input type="password" style="width: 100%; " id="password">
+        <div class="row text-center my-3">
+            <div class="div">
+                <button style="width: 150px;" class="btn btn-primary">Đăng Nhập</button>
+            </div>
+        </div>
+    </form>
+
+
+    <!-- HEADER -->
+    <div class="frame-header">
+        <div class="container">
+            <div class="row text-center">
+
+                <div class="col-md-4">HOTLINE: 0985608947</div>
+
+                <div class="col-md-4">LIÊN HỆ</div>
+
+                <div class="col-md-4">
+
+                    <button class="btn btn-info text-white" data-bs-toggle="modal" data-bs-target="#modalGioHang">
+                        Giỏ hàng
+                    </button>
+
+                    <button class="btn btn-primary" id="btn-login">
+                        Đăng nhập
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="container mt-3">
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-sm navbar-dark bg-success">
+
+
+
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="#">
+                    <img src="./image/logo2.jpg" width="40">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <ul class="navbar-nav me-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Trang Chủ</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="gioithieu.html">Giới Thiệu</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Sản Phẩm</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="tintuc.html">Tin Tức</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="lienhe.html">Liên Hệ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="giohang.html">Giỏ Hàng</a>
+                        </li>
+
+                    </ul>
+
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="text" placeholder="Search">
+                        <button class="btn btn-primary">Search</button>
+                    </form>
+
+                </div>
+            </div>
+        </nav>
+
+
+
+        <div class="row mt-3">
+            <div class="col-md-8 border p-3">
+
+                <div id="banner" class="carousel slide mb-3" data-bs-ride="carousel">
+
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <img src="./image/baner0.jpg" class="d-block w-70" id="hienthi">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="row g-2">
+
+                    <div class="col-3 frame">
+                        <img src="./image/sp2.jpg">
+                    </div>
+
+                    <div class="col-3 frame">
+                        <img src="./image/sp3.jpg">
+                    </div>
+
+                    <div class="col-3 frame">
+                        <img src="./image/sp4.jpg">
+                    </div>
+
+                    <div class="col-3 frame">
+                        <img src="./image/sp1.jpg">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 border p-3" style="height:450px">
+                <h3 id="ten">Cà phê hạt</h3>
+                <p id="mota">
+                    Sản phẩm mang đến trải nghiệm thưởng thức nguyên bản với cấu trúc hạt đồng đều, lý tưởng để bạn tự tay xay nhuyễn và khơi dậy năng lượng tỉnh táo mỗi ngày.
+                </p>
+                <h5 style="color: red;" id="gia">Giá 470.000VND - 370.000VNĐ</h5>
+                <a href="#" class="btn btn-primary">Mua Ngay</a>
+            </div>
+        </div>
+
+        <div class="row my-2 border-bottom">
+            <h3 >SẢN PHẨM TƯƠNG TỰ</h3>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <img class="card-img-top" src="./image/sp1.jpg" alt=" Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">FrshCoffee Hight Peak</h4>
+                        <p>300.000₫</p>
+                        <a href="#" class="btn btn-primary">Mua Ngay</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <img class="card-img-top" src="image/sp2.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">FreshCoffee Hight Peak</h4>
+                        <p>300.000₫</p>
+                        <a href="#" class="btn btn-primary">Mua Ngay</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <img class="card-img-top" src="./image/sp3.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">FreshCoffee Hight Peak</h4>
+                        <p>300.000₫</p>
+                        <a href="#" class="btn btn-primary">Mua Ngay</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="row my-2 border-bottom">
+            <h3>SẢN PHẨM KHUYẾN MÃI</h3>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <img class="card-img-top" src="./image/sp4.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title"> Arabica</h4>
+                        <p>300.000₫</p>
+                        <a href="#" class="btn btn-primary">Mua Ngay</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <img class="card-img-top" src="./image/sp5.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">FreshCoffee Hight Peak</h4>
+                        <p>300.000₫</p>
+                        <a href="#" class="btn btn-primary">Mua Ngay</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <img class="card-img-top" src="./image/sp6.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">FreshCoffee Hight Peak</h4>
+                        <p>300.000₫</p>
+                        <a href="#" class="btn btn-primary">Mua Ngay</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+
+    <footer class="footer mt-5 p-4">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4">
+                    <h4>Coffee</h4>
+                    <p>
+                        Hệ thống cửa hàng cà phê chính hãng,
+                        giá tốt nhất thị trường. Cam kết chất lượng
+                        và dịch vụ hàng đầu.
+                    </p>
+                </div>
+
+                <div class="col-md-4">
+                    <h4>Liên kết nhanh</h4>
+                    <ul>
+                        <li><a href="#">Trang chủ</a></li>
+                        <li><a href="#">Sản phẩm</a></li>
+                        <li><a href="#">Giới thiệu</a></li>
+                        <li><a href="#">Tin tức</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h4>Liên hệ</h4>
+                    <p>TP.HCM</p>
+                    <p>09199999</p>
+                    <p>Coffeeshop@gmail.com</p>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-3">
+                © 2026 Coffee Shop
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+
+        document.getElementById("btn-login").onclick = function () {
+            document.getElementById("login").style.display = "block"
+        }
+
+        document.querySelector(".close").onclick = function () {
+            document.getElementById("login").style.display = "none"
+        }
+
+    </script>
+    <script>
+        document.getElementById("login").addEventListener("submit", function (e) {
+            e.preventDefault(); // ngăn reload trang
+
+            let user = document.getElementById("user").value;
+            let password = document.getElementById("password").value;
+
+            if (user === "admin" && password === "1234") {
+                alert("Đăng nhập thành công!");
+            } else {
+                alert("Sai tài khoản hoặc mật khẩu!");
+            }
+        });
+        document.getElementById("btn-login").onclick = function () {
+            // Đóng giỏ hàng nếu đang mở trước khi hiện đăng nhập (tránh lỗi hiển thị)
+            var cartModal = bootstrap.Modal.getInstance(document.getElementById('modalGioHang'));
+            if (cartModal) cartModal.hide();
+
+            document.getElementById("login").style.display = "block";
+        }
+    </script>
+
+    <div class="modal fade" id="modalGioHang" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-info text-white">
+                    <h5 class="modal-title" id="exampleModalLabel">Giỏ Hàng Của Bạn</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <table class="table table-hover align-middle">
+                        <thead>
+                            <tr>
+                                <th>Ảnh</th>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                                <th>Xóa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><img src="./image/sp5.png" width="50"></td>
+                                <td>Cà phê hạt Colombiano</td>
+                                <td>370.000đ</td>
+                                <td><input type="number" value="1" style="width: 50px;" class="form-control d-inline">
+                                </td>
+                                <td>370.000đ</td>
+                                <td><button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i> X</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="text-end mt-3">
+                        <h4>Tổng tiền: <span class="text-danger">370.000đ</span></h4>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua sắm</button>
+                    <button type="button" class="btn btn- btn-success"> <a href="giohang.html" style="color:white ;">
+                            Thanh toán ngay</a> </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="js/product.js"></script>
+
+<script>
+        let currentUrl = window.location.href;
+        let url = new URL(currentUrl);
+
+        let id = Number(url.searchParams.get("id")); // ép kiểu
+
+        let vt = product.findIndex(sp => sp.id === id);
+
+        var obj = null;
+
+        if (vt !== -1) {
+            obj = product[vt];
+
+            document.getElementById("hienthi").src = `./image/${obj.hinh}`;
+            document.getElementById("ten").innerText = obj.ten;
+            document.getElementById("moTa").innerText = obj.moTa;
+            document.getElementById("giaBan").innerText = obj.giaBan;
+
+        } else {
+            console.log("Không tìm thấy sản phẩm");
+        }
+
+    </script>
+</html>
